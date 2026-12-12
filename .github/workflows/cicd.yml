@@ -23,7 +23,7 @@ jobs:
         run : echo "testing the app"
   
   deploy:
-    runs-on: ubu
+    runs-on: ubuntu-latest
     steps:
       - name: Deploying on ec2
         run: echo "deploying the code"
