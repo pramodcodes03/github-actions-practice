@@ -7,26 +7,26 @@ jobs:
   code:
     runs-on: ubuntu-latest
     steps:
-      - name: clone the code
-        run: echo "cloning the code"
-  
+      - name: Clone the code
+        run: echo "Cloning the code"
+
   build:
     needs: code
     runs-on: ubuntu-latest
     steps:
-      - name: build using docker
-        run : echo "building using docker"
-  
+      - name: Build using Docker
+        run: echo "Building using Docker"
+
   test:
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - name : running test cases
-        run : echo "testing the app"
-  
+      - name: Running test cases
+        run: echo "Testing the app"
+
   deploy:
-    needs: [build, test]
+    needs: test
     runs-on: ubuntu-latest
     steps:
-      - name: Deploying on ec2
-        run: echo "deploying the code"
+      - name: Deploying on EC2
+        run: echo "Deploying the code"
